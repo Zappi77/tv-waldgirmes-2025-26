@@ -12,14 +12,16 @@ Die Seite enthält:
 - planmäßige Uhrzeit je Spiel
 - Teamlogos und Links zu Teamseiten
 - MVPs mit Spielerinnenlinks
-- Kurzberichte aus VBL-Spielartikeln bzw. neutralen Spieldaten
-- Links zu Spieldetails, Statistik-PDF, Spielartikeln und YouTube-Video
+- individuelle Kurzberichte mit jeweils drei Sätzen aus Spielverlauf, VBL-Berichten und MVP-Daten
+- Links zu Spieldetails, offiziellem SAMS-Spielbericht und separater VBL-Spielstatistik
+- alle 68 auf den VBL-Spieldetailseiten zugeordneten Vor- und Nachberichte
+- YouTube-Direktlinks für alle 28 Spiele
 - Punkteverlauf als Kreis-Kette
 - Tabellenverlauf und Abschlusstabellen
 - Kreuztabelle
 - Saisonbilanz
 - Waldgirmeser MVP-Auswertung
-- bekannte YouTube-Direktlinks sowie Suchlinks als Platzhalter fuer spaeter nachzutragende Direktvideos
+- Footer mit Copyright, Impressum und Datenschutz
 
 ## Dateien
 
@@ -119,8 +121,8 @@ Typische Anpassungen:
 
 - YouTube-Aufrufe: `youtubeViews`
 - Stichtag der YouTube-Aufrufe: `youtubeViewsDate`
-- neue/andere Links: `videoUrl`, `videoUnavailable`, `articleUrl`
-- Spieltexte: `gameSummaries`
+- neue/andere Links: `videoUrl`, `articleUrl`, `articleLinks`, `statsUrl`
+- Spieltexte: `summary` innerhalb der Spiele
 - MVPs: `mvps`
 - Logos: `teamLogoUrls`
 
@@ -137,6 +139,16 @@ git push
 Die Teamlogos, Spieldetails, Statistik-PDFs, Spielartikel und YouTube-Videos werden extern verlinkt. Bildergalerien sind derzeit nicht hinterlegt.
 
 ## Änderungshistorie
+
+### 04.07.2026
+
+- SAMS-PDFs einheitlich als `Offizieller Spielbericht` bezeichnet
+- 26 verfügbare VBL-Spielstatistiken nach dem Schema `https://live.volleyball-bundesliga.de/2025-26/Women/[SPIELNUMMER].pdf` ergänzt; die bei VBL fehlenden PDFs für #3026 und #3134 eindeutig gekennzeichnet
+- alle 68 Artikel aus den VBL-Spieldetails als eigene, betitelte Artikelchips dargestellt
+- Kurzberichte aller 28 Spiele auf jeweils drei Sätze erweitert
+- Copyright, Impressum und Datenschutz im Footer ergänzt
+- übernommene Köln-/Straubing-Bezeichner in JavaScript, HTML und CSS bereinigt
+- Responsive-, Syntax- und Linkchecks erneuert
 
 ### 27.06.2026
 

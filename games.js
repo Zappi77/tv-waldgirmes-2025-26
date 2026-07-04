@@ -636,7 +636,7 @@ const games = [
     ],
     "rankAfter": 3,
     "summary": [
-      "Waldgirmes legte beim Pro-Liga-Debüt einen Start nach Maß hin: Mit druckvollen Aufschlägen und sicherer Annahme geriet Dingolfing früh ins Hintertreffen. Der TVW kontrollierte alle drei Sätze und gewann deutlich mit 25:17, 25:15 und 25:21."
+      "Waldgirmes legte beim Pro-Liga-Debüt einen Start nach Maß hin: Mit druckvollen Aufschlägen und sicherer Annahme geriet Dingolfing früh ins Hintertreffen. Der TVW kontrollierte alle drei Sätze und gewann deutlich mit 25:17, 25:15 und 25:21. Als MVPs wurden Benja Lensing (TV Waldgirmes) und Lisa Winkler (TV Dingolfing) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/VPvNgRcJTd8?si=3_vWINzSZNnkLUdm",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778417101",
@@ -657,7 +657,8 @@ const games = [
         "title": "Saisonstart in Waldgirmes",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778360474"
       }
-    ]
+    ],
+    "youtubeViews": 1782
   },
   {
     "number": 3013,
@@ -694,10 +695,10 @@ const games = [
     "rankAfter": 6,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778486623",
     "summary": [
-      "Waldgirmes überraschte den Favoriten zunächst und holte den ersten Satz mit 25:23. Vilsbiburg erhöhte danach den Druck, entschied drei umkämpfte Durchgänge nacheinander für sich und drehte die Partie zum 3:1-Heimsieg."
+      "Waldgirmes überraschte den Favoriten zunächst und holte den ersten Satz mit 25:23. Vilsbiburg erhöhte danach den Druck, entschied drei umkämpfte Durchgänge nacheinander für sich und drehte die Partie zum 3:1-Heimsieg. Als MVPs wurden Pia Fernau (Rote Raben Vilsbiburg) und Emma Carlotta Dogu (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/L8OjY6OCCwM?si=mZwtjTdO1zpVtxfs",
-    "youtubeViews": 1895,
+    "youtubeViews": 1896,
     "articleLinks": [
       {
         "title": "3:1-Sieg im ersten Heimspiel",
@@ -744,7 +745,7 @@ const games = [
     "rankAfter": 9,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778745287",
     "summary": [
-      "Nach frühem Dresdner Vorsprung stabilisierte Waldgirmes Annahme und Abwehr und gewann den ersten Satz mit 25:22. Anschließend übernahm der VCO wieder die Kontrolle und entschied die folgenden Durchgänge mit 25:18, 25:22 und 25:18 zum 3:1-Auswärtssieg."
+      "Nach frühem Dresdner Vorsprung stabilisierte Waldgirmes Annahme und Abwehr und gewann den ersten Satz mit 25:22. Anschließend übernahm der VCO wieder die Kontrolle und entschied die folgenden Durchgänge mit 25:18, 25:22 und 25:18 zum 3:1-Auswärtssieg. Als MVPs wurden Emma Carlotta Dogu (TV Waldgirmes) und Lena Olliges (VCO Dresden) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/acwPxPbJXro?si=iYZ0WwHHOvlWhHb5",
     "youtubeViews": 1637,
@@ -801,7 +802,7 @@ const games = [
     ],
     "rankAfter": 6,
     "summary": [
-      "Hörde erwischte den besseren Start und gewann den Auftaktsatz mit 25:19. Waldgirmes reagierte überzeugend, steigerte Aufschlagdruck und Angriff und gab in den drei folgenden Sätzen nur noch 53 Punkte ab – das 3:1 machte das erfolgreiche Doppelspiel-Wochenende komplett."
+      "Hörde erwischte den besseren Start und gewann den Auftaktsatz mit 25:19. Waldgirmes reagierte überzeugend, steigerte Aufschlagdruck und Angriff und gab in den drei folgenden Sätzen nur noch 53 Punkte ab – das 3:1 machte das erfolgreiche Doppelspiel-Wochenende komplett. Als MVPs wurden Elisabeth Kesper (TV Waldgirmes) und Frauke Böcker (TV Hörde) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/PKLazB6ta1I?si=NMfYSXLj23zeQF7y",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778587417",
@@ -818,7 +819,8 @@ const games = [
         "title": "Weiterer Spielbericht",
         "url": "https://www.volleyball-bundesliga.de/cms/home/2_bundesliga_frauen/2_bundesliga_frauen_pro/mannschaften.xhtml?766577326.showSingleArticle=778546892&c.teamId=776309795&c.view=news"
       }
-    ]
+    ],
+    "youtubeViews": 1577
   },
   {
     "number": 3026,
@@ -853,7 +855,7 @@ const games = [
     ],
     "rankAfter": 4,
     "summary": [
-      "In Berlin behauptete sich Waldgirmes im ausgeglichenen ersten Satz mit 25:22. Danach dominierte der Aufsteiger die Partie deutlich, ließ dem ersatzgeschwächten BBSC mit 25:14 und 25:16 kaum noch Möglichkeiten und feierte den ersten Auswärtssieg."
+      "In Berlin behauptete sich Waldgirmes im ausgeglichenen ersten Satz mit 25:22. Danach dominierte der Aufsteiger die Partie deutlich, ließ dem ersatzgeschwächten BBSC mit 25:14 und 25:16 kaum noch Möglichkeiten und feierte den ersten Auswärtssieg. Als MVPs wurden Hanna Christin Lengkey (BBSC Berlin) und Leonie Amann (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/pzAx-tHBD2A?si=yw_bIBGRisMrqGbd",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778688317",
@@ -874,7 +876,8 @@ const games = [
         "title": "Waldgirmes: Aufsteiger mit Bekannten",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778620484"
       }
-    ]
+    ],
+    "youtubeViews": 1454
   },
   {
     "number": 3029,
@@ -909,7 +912,7 @@ const games = [
     ],
     "rankAfter": 4,
     "summary": [
-      "Waldgirmes bestätigte seine starke Frühform mit einem souveränen Heimsieg gegen Grimma. Nach dem 25:19 zum Auftakt dominierte der TVW den zweiten Satz mit 25:11 und brachte auch den dritten Durchgang mit 25:21 sicher nach Hause."
+      "Waldgirmes bestätigte seine starke Frühform mit einem souveränen Heimsieg gegen Grimma. Nach dem 25:19 zum Auftakt dominierte der TVW den zweiten Satz mit 25:11 und brachte auch den dritten Durchgang mit 25:21 sicher nach Hause. Als MVPs wurden Vanessa Krauß (TV Waldgirmes) und Ylva Holthues (ESA Grimma Volleys) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/aaz57m8uz5s?si=4g1GuSv6u03HISz_",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778796186",
@@ -918,7 +921,8 @@ const games = [
         "title": "Waldgirmes in der Erfolgsspur",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778796186"
       }
-    ]
+    ],
+    "youtubeViews": 1385
   },
   {
     "number": 3039,
@@ -953,7 +957,7 @@ const games = [
     ],
     "rankAfter": 3,
     "summary": [
-      "Waldgirmes setzte Stralsund von Beginn an unter Druck und gewann den ersten Satz deutlich mit 25:14. Nur im zweiten Durchgang wurde es beim 25:22 enger; anschließend machten die Gäste mit 25:15 den klaren 3:0-Auswärtssieg perfekt."
+      "Waldgirmes setzte Stralsund von Beginn an unter Druck und gewann den ersten Satz deutlich mit 25:14. Nur im zweiten Durchgang wurde es beim 25:22 enger; anschließend machten die Gäste mit 25:15 den klaren 3:0-Auswärtssieg perfekt. Als MVPs wurden Larissa Hiemer (Sparkassen Wildcats Stralsund) und Leonie Amann (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/cd6jF9sQbIk?si=LlGzQbZ7hJeaZkAn",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779017940",
@@ -970,7 +974,8 @@ const games = [
         "title": "Der nächste Heimsieg soll her",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778967555"
       }
-    ]
+    ],
+    "youtubeViews": 1680
   },
   {
     "number": 3043,
@@ -1007,7 +1012,7 @@ const games = [
     "rankAfter": 2,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779286379",
     "summary": [
-      "Düsseldorf bestimmte zunächst das Geschehen und gewann den ersten Satz mit 25:15. Waldgirmes fand danach seinen Rhythmus, drehte die Partie mit immer größerer Kontrolle und entschied die folgenden Sätze 25:17, 25:19 und 25:12."
+      "Düsseldorf bestimmte zunächst das Geschehen und gewann den ersten Satz mit 25:15. Waldgirmes fand danach seinen Rhythmus, drehte die Partie mit immer größerer Kontrolle und entschied die folgenden Sätze 25:17, 25:19 und 25:12. Als MVPs wurden Leonie Amann (TV Waldgirmes) und Lara Drölle (Eintracht Spontent Düsseldorf) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/watch?v=GkEZGGsLrRo&pp=ygUwRFlOIEVpbnRyYWNodCBTcG9udGVudCBEw7xzc2VsZG9yZiBUViBXYWxkZ2lybWVz",
     "youtubeViews": 2911,
@@ -1057,7 +1062,7 @@ const games = [
     "rankAfter": 4,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779392290",
     "summary": [
-      "Waldgirmes startete in Straubing stark und gewann den ersten Satz mit 25:17. Im zweiten Durchgang fehlten beim 25:27 nur zwei Punkte zur 2:0-Führung; anschließend setzte sich NawaRo mit 25:20 und 25:22 zum 3:1 durch."
+      "Waldgirmes startete in Straubing stark und gewann den ersten Satz mit 25:17. Im zweiten Durchgang fehlten beim 25:27 nur zwei Punkte zur 2:0-Führung; anschließend setzte sich NawaRo mit 25:20 und 25:22 zum 3:1 durch. Als MVPs wurden Theresa Barner (NawaRo Straubing) und Maja Löcker (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/2RGQWsr9K94?si=CrUJR-UriWw-uvze",
     "youtubeViews": 1118,
@@ -1112,7 +1117,7 @@ const games = [
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779503595",
     "videoUrl": "https://www.youtube.com/watch?v=71rxtFJxuYk",
     "summary": [
-      "Leverkusen gewann den Auftaktsatz mit 25:17, doch Waldgirmes antwortete in einem hochklassigen Heimspiel eindrucksvoll. Der TVW entschied drei enge Sätze mit 27:25, 25:18 und 25:21 und drehte die Partie zum 3:1."
+      "Leverkusen gewann den Auftaktsatz mit 25:17, doch Waldgirmes antwortete in einem hochklassigen Heimspiel eindrucksvoll. Der TVW entschied drei enge Sätze mit 27:25, 25:18 und 25:21 und drehte die Partie zum 3:1. Als MVPs wurden Leonie Amann (TV Waldgirmes) und Svenja Enning (BayerVolleys Leverkusen) ausgezeichnet."
     ],
     "youtubeViews": 976,
     "articleLinks": [
@@ -1169,7 +1174,7 @@ const games = [
     "rankAfter": 4,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779590017",
     "summary": [
-      "Planegg-Krailling legte mit zwei klaren Satzgewinnen vor. Waldgirmes steigerte sich, erzwang mit einem 25:23 den vierten Durchgang und hielt die Partie dort lange offen, ehe der TVPK mit 25:20 den 3:1-Heimsieg sicherte."
+      "Planegg-Krailling legte mit zwei klaren Satzgewinnen vor. Waldgirmes steigerte sich, erzwang mit einem 25:23 den vierten Durchgang und hielt die Partie dort lange offen, ehe der TVPK mit 25:20 den 3:1-Heimsieg sicherte. Als MVPs wurden Joana Huber (TV Planegg-Krailling) und Leonie Amann (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/pwomfN_sZbE?si=58MUexnGUWxOjQ3Z",
     "youtubeViews": 825,
@@ -1219,7 +1224,7 @@ const games = [
     "rankAfter": 7,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779715486",
     "summary": [
-      "Mit einem furiosen 25:14 erwischte Waldgirmes einen Traumstart gegen Oythe. Der zweite Satz kippte erst in der Verlängerung mit 26:24 zum VfL; danach übernahmen die Gäste zunehmend die Kontrolle und gewannen 25:19 sowie 25:17."
+      "Mit einem furiosen 25:14 erwischte Waldgirmes einen Traumstart gegen Oythe. Der zweite Satz kippte erst in der Verlängerung mit 26:24 zum VfL; danach übernahmen die Gäste zunehmend die Kontrolle und gewannen 25:19 sowie 25:17. Als MVPs wurden Greta Martin (TV Waldgirmes) und Annelis Lotte Denise Tyws (VfL Oythe) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/_hDuB_-8Svg?si=_QCMSoaTW3JaTYD9",
     "youtubeViews": 759,
@@ -1266,9 +1271,9 @@ const games = [
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779814947",
     "videoUrl": "https://www.youtube.com/watch?v=khdnUTTvulc",
     "summary": [
-      "Köln entschied die ersten beiden engen Sätze mit 25:21 und 25:22. Waldgirmes verkürzte durch ein 25:21 und durfte auf einen Punkt hoffen, doch SnowTrex dominierte den vierten Durchgang mit 25:15 und gewann 3:1."
+      "Köln entschied die ersten beiden engen Sätze mit 25:21 und 25:22. Waldgirmes verkürzte durch ein 25:21 und durfte auf einen Punkt hoffen, doch SnowTrex dominierte den vierten Durchgang mit 25:15 und gewann 3:1. Als MVPs wurden Emma Carlotta Dogu (TV Waldgirmes) und Melanie Gosmann (DSHS SnowTrex Köln) ausgezeichnet."
     ],
-    "youtubeViews": 913,
+    "youtubeViews": 914,
     "articleLinks": [
       {
         "title": "TVW beendet das Jahr als Tabellenachter",
@@ -1319,7 +1324,7 @@ const games = [
     ],
     "rankAfter": 6,
     "summary": [
-      "Waldgirmes ging in Markkleeberg zweimal nach Sätzen in Führung, doch die Gastgeberinnen fanden jeweils eine Antwort. Nach vier wechselhaften Durchgängen setzte sich Markkleeberg im Tie-Break mit 15:12 durch; der TVW nahm immerhin einen Tabellenpunkt mit."
+      "Waldgirmes ging in Markkleeberg zweimal nach Sätzen in Führung, doch die Gastgeberinnen fanden jeweils eine Antwort. Nach vier wechselhaften Durchgängen setzte sich Markkleeberg im Tie-Break mit 15:12 durch; der TVW nahm immerhin einen Tabellenpunkt mit. Als MVPs wurden Tabea-Éliane Dreiack (Neuseenland-Volleys Markkleeberg) und Elisabeth Kesper (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/180yNPy02f4?si=wy6jp_EE9rSSFu_M",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779942190",
@@ -1332,7 +1337,8 @@ const games = [
         "title": "Jahresauftakt gegen Mitaufsteiger",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779914664"
       }
-    ]
+    ],
+    "youtubeViews": 2110
   },
   {
     "number": 3092,
@@ -1368,7 +1374,7 @@ const games = [
     ],
     "rankAfter": 6,
     "summary": [
-      "Waldgirmes startete in Dingolfing mit einem 25:18, musste aber den Satzausgleich hinnehmen. Danach spielte der TVW nahezu fehlerfrei, dominierte die Durchgänge drei und vier mit 25:11 sowie 25:14 und gewann verdient 3:1."
+      "Waldgirmes startete in Dingolfing mit einem 25:18, musste aber den Satzausgleich hinnehmen. Danach spielte der TVW nahezu fehlerfrei, dominierte die Durchgänge drei und vier mit 25:11 sowie 25:14 und gewann verdient 3:1. Als MVPs wurden Selina Ebner (TV Dingolfing) und Leonie Amann (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/t2mjxIV53y0?si=xfPREEEsTsTdl-Ad",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780025208",
@@ -1381,7 +1387,8 @@ const games = [
         "title": "Heimspiel zum Jahresauftakt",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779968104"
       }
-    ]
+    ],
+    "youtubeViews": 1206
   },
   {
     "number": 3104,
@@ -1418,7 +1425,7 @@ const games = [
     "rankAfter": 7,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780119820",
     "summary": [
-      "Waldgirmes bot dem Tabellenführer im ersten Satz eine nahezu perfekte Leistung und gewann 25:21. Vilsbiburg stellte sich danach besser ein, setzte sich in drei zunehmend deutlichen Durchgängen durch und nahm mit dem 3:1 alle Punkte mit."
+      "Waldgirmes bot dem Tabellenführer im ersten Satz eine nahezu perfekte Leistung und gewann 25:21. Vilsbiburg stellte sich danach besser ein, setzte sich in drei zunehmend deutlichen Durchgängen durch und nahm mit dem 3:1 alle Punkte mit. Als MVPs wurden Leonie Amann (TV Waldgirmes) und Tina De Groot (Rote Raben Vilsbiburg) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/gWTo4PeMiWI?si=m2jzjFJlhuw12KXw",
     "youtubeViews": 1515,
@@ -1470,7 +1477,7 @@ const games = [
     ],
     "rankAfter": 7,
     "summary": [
-      "Alle drei Sätze in Hörde waren lange offen, doch Waldgirmes blieb in den Schlussphasen konsequenter. Nach dem knappen 25:23 zum Auftakt folgten zwei 25:20-Satzgewinne und damit ein umkämpftes, aber glattes 3:0."
+      "Alle drei Sätze in Hörde waren lange offen, doch Waldgirmes blieb in den Schlussphasen konsequenter. Nach dem knappen 25:23 zum Auftakt folgten zwei 25:20-Satzgewinne und damit ein umkämpftes, aber glattes 3:0. Als MVPs wurden Vanessa Gorny (TV Hörde) und Leonie Amann (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/NnJnccGN03w?si=OPLw20uEna4zapih",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780235426",
@@ -1483,7 +1490,8 @@ const games = [
         "title": "Erstes Heimspiel 2026",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780183155"
       }
-    ]
+    ],
+    "youtubeViews": 1087
   },
   {
     "number": 3117,
@@ -1518,7 +1526,7 @@ const games = [
     ],
     "rankAfter": 7,
     "summary": [
-      "Berlin hielt im ersten Satz stark dagegen, Waldgirmes setzte sich jedoch mit 26:24 durch. Der TVW nutzte den Schwung für ein klares 25:14 und ließ auch im dritten Durchgang beim 25:21 nichts mehr anbrennen."
+      "Berlin hielt im ersten Satz stark dagegen, Waldgirmes setzte sich jedoch mit 26:24 durch. Der TVW nutzte den Schwung für ein klares 25:14 und ließ auch im dritten Durchgang beim 25:21 nichts mehr anbrennen. Als MVPs wurden Maja Löcker (TV Waldgirmes) und Alina Gottlebe-Fröhlich (BBSC Berlin) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/HtdgcK05VWA?si=vAmHxYdleS97hfCN",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780293908",
@@ -1527,7 +1535,8 @@ const games = [
         "title": "BBSC-Steigerung nicht belohnt",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780293908"
       }
-    ]
+    ],
+    "youtubeViews": 896
   },
   {
     "number": 3120,
@@ -1562,7 +1571,7 @@ const games = [
     ],
     "rankAfter": 7,
     "summary": [
-      "Der erste Satz in Grimma war bis in die Verlängerung völlig offen, ging aber mit 29:27 an die Gastgeberinnen. Dieser Rückschlag zeigte Wirkung: Grimma spielte anschließend druckvoll und nahezu fehlerfrei und vollendete mit 25:19 und 25:14 die Revanche für das Hinspiel."
+      "Der erste Satz in Grimma war bis in die Verlängerung völlig offen, ging aber mit 29:27 an die Gastgeberinnen. Dieser Rückschlag zeigte Wirkung: Grimma spielte anschließend druckvoll und nahezu fehlerfrei und vollendete mit 25:19 und 25:14 die Revanche für das Hinspiel. Als MVPs wurden Sophie Dreblow (ESA Grimma Volleys) und Leonie Amann (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/S1UCFiaGQvI?si=qAO7_vGTLljll5P9",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780378303",
@@ -1575,7 +1584,8 @@ const games = [
         "title": "DUELL auf AUGENHÖHE",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780354994"
       }
-    ]
+    ],
+    "youtubeViews": 888
   },
   {
     "number": 3183,
@@ -1612,7 +1622,7 @@ const games = [
     "rankAfter": 7,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780403317",
     "summary": [
-      "Dresden gewann den Auftaktsatz mit 25:20, Waldgirmes glich mit 25:21 aus. Im dritten Satz drehte der VCO einen deutlichen Rückstand noch zum 26:24 und brachte anschließend auch den engen vierten Durchgang mit 25:23 nach Hause."
+      "Dresden gewann den Auftaktsatz mit 25:20, Waldgirmes glich mit 25:21 aus. Im dritten Satz drehte der VCO einen deutlichen Rückstand noch zum 26:24 und brachte anschließend auch den engen vierten Durchgang mit 25:23 nach Hause. Als MVPs wurden Jette Hippel (VCO Dresden) und Yva Cesar (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/Vm6rasmd99Y?si=uLMpf8_1DUzlumFb",
     "youtubeViews": 1207,
@@ -1662,7 +1672,7 @@ const games = [
     ],
     "rankAfter": 7,
     "summary": [
-      "Stralsund ging in einem ausgeglichenen Spiel zweimal nach Sätzen in Führung. Waldgirmes erzwang jeweils den Ausgleich, drehte im vierten Durchgang einen Rückstand und behielt auch im Tie-Break die Nerven – 15:12 und 3:2 für den TVW."
+      "Stralsund ging in einem ausgeglichenen Spiel zweimal nach Sätzen in Führung. Waldgirmes erzwang jeweils den Ausgleich, drehte im vierten Durchgang einen Rückstand und behielt auch im Tie-Break die Nerven – 15:12 und 3:2 für den TVW. Als MVPs wurden Benja Lensing (TV Waldgirmes) und Gesa Brandstrup (Sparkassen Wildcats Stralsund) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/TZYtxAiAM44?si=qD2IvALXSbcb2Fl3",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780486359",
@@ -1679,7 +1689,8 @@ const games = [
         "title": "Weiterer Trip in den Süden",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780439331"
       }
-    ]
+    ],
+    "youtubeViews": 1413
   },
   {
     "number": 3134,
@@ -1715,7 +1726,7 @@ const games = [
     "rankAfter": 7,
     "videoUrl": "https://www.youtube.com/watch?v=UpgGZzo0GO4&pp=ygUwRFlOIEVpbnRyYWNodCBTcG9udGVudCBEw7xzc2VsZG9yZiBUViBXYWxkZ2lybWVz",
     "summary": [
-      "In Düsseldorf blieb jeder Satz bis in die Schlussphase offen. Waldgirmes spielte jedoch ohne Wechsel bemerkenswert konstant, entschied die Durchgänge mit 25:23, 25:22 und 25:21 und belohnte sich mit einem glatten 3:0-Auswärtssieg."
+      "In Düsseldorf blieb jeder Satz bis in die Schlussphase offen. Waldgirmes spielte jedoch ohne Wechsel bemerkenswert konstant, entschied die Durchgänge mit 25:23, 25:22 und 25:21 und belohnte sich mit einem glatten 3:0-Auswärtssieg. Als MVPs wurden Maya Lucia Kleinpeter (Eintracht Spontent Düsseldorf) und Benja Lensing (TV Waldgirmes) ausgezeichnet."
     ],
     "youtubeViews": 3296,
     "articleUrl": "https://www.giessener-allgemeine.de/sport/lokalsport/tv-waldgirmes-gelingt-glatter-sieg-bei-eintracht-duesseldorf-2-volleyball-bundesliga-pro-94185247.html",
@@ -1760,7 +1771,7 @@ const games = [
     "rankAfter": 7,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780755770",
     "summary": [
-      "Straubing ließ Waldgirmes im ersten Satz beim 25:12 kaum ins Spiel kommen. Nur der zweite Durchgang war bis zum 22:25 umkämpft; anschließend dominierte NawaRo erneut deutlich und beendete die Partie mit 25:9."
+      "Straubing ließ Waldgirmes im ersten Satz beim 25:12 kaum ins Spiel kommen. Nur der zweite Durchgang war bis zum 22:25 umkämpft; anschließend dominierte NawaRo erneut deutlich und beendete die Partie mit 25:9. Als MVPs wurden Leonie Amann (TV Waldgirmes) und Amber de Tant (NawaRo Straubing) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/-YuWpuyfppI?si=0CpiXswcDwEXHOVK",
     "youtubeViews": 805,
@@ -1815,7 +1826,7 @@ const games = [
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780936950",
     "videoUrl": "https://www.youtube.com/watch?v=5d2UbtLz_-I",
     "summary": [
-      "Leverkusen setzte Waldgirmes in den ersten beiden Sätzen stark unter Druck und gewann 25:12 sowie 25:15. Der TVW reagierte mit einem klaren 25:15, doch die BayerVolleys übernahmen im vierten Durchgang wieder die Kontrolle und siegten 3:1."
+      "Leverkusen setzte Waldgirmes in den ersten beiden Sätzen stark unter Druck und gewann 25:12 sowie 25:15. Der TVW reagierte mit einem klaren 25:15, doch die BayerVolleys übernahmen im vierten Durchgang wieder die Kontrolle und siegten 3:1. Als MVPs wurden Svenja Enning (BayerVolleys Leverkusen) und Emma Carlotta Dogu (TV Waldgirmes) ausgezeichnet."
     ],
     "youtubeViews": 834,
     "articleLinks": [
@@ -1863,7 +1874,7 @@ const games = [
     "rankAfter": 8,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781014868",
     "summary": [
-      "Waldgirmes fand gegen das druckvolle Spiel von Planegg-Krailling keinen dauerhaften Zugriff. Nach einem noch umkämpften 20:25 zogen die Gäste davon und entschieden die folgenden Sätze mit 25:15 und 25:16 klar für sich."
+      "Waldgirmes fand gegen das druckvolle Spiel von Planegg-Krailling keinen dauerhaften Zugriff. Nach einem noch umkämpften 20:25 zogen die Gäste davon und entschieden die folgenden Sätze mit 25:15 und 25:16 klar für sich. Als MVPs wurden Leonie Amann (TV Waldgirmes) und Elisabeth Kettenbach (TV Planegg-Krailling) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/0U7HQppWtvc?si=JBSzsPGRX_EebxHu",
     "youtubeViews": 975,
@@ -1909,7 +1920,7 @@ const games = [
     "rankAfter": 8,
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781141558",
     "summary": [
-      "Oythe erwischte den besseren Start und gewann die ersten beiden Sätze deutlich. Waldgirmes verkürzte mit einem starken 25:21, doch der VfL blieb im vierten Durchgang stabil und machte mit 25:23 den 3:1-Heimsieg perfekt."
+      "Oythe erwischte den besseren Start und gewann die ersten beiden Sätze deutlich. Waldgirmes verkürzte mit einem starken 25:21, doch der VfL blieb im vierten Durchgang stabil und machte mit 25:23 den 3:1-Heimsieg perfekt. Als MVPs wurden Jacklyn Simms (VfL Oythe) und Maret Schlinkheider (TV Waldgirmes) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/mzbLpZ_uojs?si=V5Ces3p9YWKo4GmM",
     "youtubeViews": 1569,
@@ -1959,7 +1970,7 @@ const games = [
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781298348",
     "videoUrl": "https://www.youtube.com/watch?v=HU76cUZ11Bs",
     "summary": [
-      "Das Duell in Köln war über drei Sätze ein Nervenspiel. Waldgirmes entschied den Auftakt erst mit 29:27, behauptete sich danach 25:21 und wehrte im dritten Durchgang den Kölner Satzgewinn erneut in der Verlängerung zum 27:25 ab."
+      "Das Duell in Köln war über drei Sätze ein Nervenspiel. Waldgirmes entschied den Auftakt erst mit 29:27, behauptete sich danach 25:21 und wehrte im dritten Durchgang den Kölner Satzgewinn erneut in der Verlängerung zum 27:25 ab. Als MVPs wurden Annika Stenchly (DSHS SnowTrex Köln) und Leonie Amann (TV Waldgirmes) ausgezeichnet."
     ],
     "youtubeViews": 809,
     "articleLinks": [
@@ -2011,7 +2022,7 @@ const games = [
     ],
     "rankAfter": 8,
     "summary": [
-      "Markkleeberg gewann den engen ersten Satz mit 26:24, doch Waldgirmes antwortete beim Saisonfinale entschlossen. Der TVW übernahm mit 25:16 und 25:18 die Kontrolle und brachte den vierten Satz mit 25:22 zum 3:1-Erfolg nach Hause."
+      "Markkleeberg gewann den engen ersten Satz mit 26:24, doch Waldgirmes antwortete beim Saisonfinale entschlossen. Der TVW übernahm mit 25:16 und 25:18 die Kontrolle und brachte den vierten Satz mit 25:22 zum 3:1-Erfolg nach Hause. Als MVPs wurden Leonie Amann (TV Waldgirmes) und Franziska Nitsche (Neuseenland-Volleys Markkleeberg) ausgezeichnet."
     ],
     "videoUrl": "https://www.youtube.com/live/95rKYhDQ0_Q?si=AqiIMFN0-yC-eeYe",
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781383194",
@@ -2028,7 +2039,8 @@ const games = [
         "title": "Saisonausklang in Waldgirmes",
         "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781358698"
       }
-    ]
+    ],
+    "youtubeViews": 1235
   }
 ];
 

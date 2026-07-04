@@ -15,30 +15,30 @@ const filterButtons = document.querySelectorAll(".filter-button");
 
 const focusTeam = "TV Waldgirmes";
 
-function isKoelnWin(game) {
+function isFocusTeamWin(game) {
   const [homeSets, awaySets] = game.score.split(":").map(Number);
   return game.home === focusTeam ? homeSets > awaySets : awaySets > homeSets;
 }
 
-function koelnSets(game) {
+function focusTeamSets(game) {
   const [homeSets, awaySets] = game.score.split(":").map(Number);
   return game.home === focusTeam ? { own: homeSets, opponent: awaySets } : { own: awaySets, opponent: homeSets };
 }
 
-function koelnPoints(game) {
-  const sets = koelnSets(game);
+function focusTeamPoints(game) {
+  const sets = focusTeamSets(game);
   if (sets.own === 3 && sets.opponent <= 1) return 3;
   if (sets.own === 3 && sets.opponent === 2) return 2;
   if (sets.own === 2 && sets.opponent === 3) return 1;
   return 0;
 }
 
-function koelnScore(game) {
-  const sets = koelnSets(game);
+function focusTeamScore(game) {
+  const sets = focusTeamSets(game);
   return `${sets.own}:${sets.opponent}`;
 }
 
-function koelnBallPoints(game) {
+function focusTeamBallPoints(game) {
   const [homePoints, awayPoints] = game.ballPoints.split(":").map(Number);
   return game.home === focusTeam ? { own: homePoints, opponent: awayPoints } : { own: awayPoints, opponent: homePoints };
 }
@@ -148,14 +148,14 @@ function renderCards(filter = "all") {
     .filter(game => {
       if (filter === "home") return game.home === focusTeam;
       if (filter === "away") return game.away === focusTeam;
-      if (filter === "win") return isKoelnWin(game);
-      if (filter === "loss") return !isKoelnWin(game);
+      if (filter === "win") return isFocusTeamWin(game);
+      if (filter === "loss") return !isFocusTeamWin(game);
       return true;
     })
     .forEach(game => {
       const node = template.content.cloneNode(true);
       const card = node.querySelector(".game-card");
-      const won = isKoelnWin(game);
+      const won = isFocusTeamWin(game);
 
       card.classList.add(won ? "win" : "loss");
       card.dataset.homeAway = game.home === focusTeam ? "home" : "away";
@@ -191,21 +191,39 @@ function renderCards(filter = "all") {
       });
 
       const detailUrl = `https://www.volleyball-bundesliga.de/popup/matchSeries/matchDetails.xhtml?matchId=${game.matchId}`;
-      const statsUrl = game.statsUrl || `https://live.volleyball-bundesliga.de/2025-26/Women/${game.number}.pdf`;
+      const officialReportUrl = game.statsUrl;
+      const statsUrl = `https://live.volleyball-bundesliga.de/2025-26/Women/${game.number}.pdf`;
       node.querySelector(".detail-link").href = detailUrl;
-      node.querySelector(".stats-link").href = statsUrl;
+      node.querySelector(".official-report-link").href = officialReportUrl;
+      const statsLink = node.querySelector(".stats-link");
+      if ([3026, 3134].includes(game.number)) {
+        statsLink.removeAttribute("href");
+        statsLink.classList.add("disabled");
+        statsLink.textContent = "Spielstatistik nicht verfügbar";
+      } else {
+        statsLink.href = statsUrl;
+      }
 
-      const articleLink = node.querySelector(".article-link");
-      const articleLinks = game.articleLinks?.length
+      const articleLinksEl = node.querySelector(".article-links");
+      const articles = game.articleLinks?.length
         ? game.articleLinks
         : (game.articleUrl ? [{ title: "Spielbericht", url: game.articleUrl }] : []);
-      articleLinks.forEach((article, index) => {
-        const link = index === 0 ? articleLink : articleLink.cloneNode();
+      articles.forEach((article) => {
+        const link = document.createElement("a");
+        const origin = document.createElement("span");
+        const title = document.createElement("span");
+        const isVbl = article.url.includes("volleyball-bundesliga.de");
+        link.className = "article-chip";
         link.href = article.url;
-        link.classList.remove("disabled");
-        link.textContent = article.title || `Artikel ${index + 1}`;
-        link.title = article.title || `Artikel ${index + 1}`;
-        if (index > 0) articleLink.parentElement.insertBefore(link, node.querySelector(".video-link"));
+        link.target = "_blank";
+        link.rel = "noreferrer";
+        link.setAttribute("aria-label", `${isVbl ? "VBL" : "WEB"}: ${article.title}`);
+        origin.className = "article-origin";
+        origin.textContent = isVbl ? "VBL" : "WEB";
+        title.className = "article-title";
+        title.textContent = article.title || "Spielbericht";
+        link.append(origin, title);
+        articleLinksEl.append(link);
       });
 
       const videoLink = node.querySelector(".video-link");
@@ -243,8 +261,8 @@ function renderPointsChain() {
   let totalPoints = 0;
 
   games.forEach((game, index) => {
-    const points = koelnPoints(game);
-    const score = koelnScore(game);
+    const points = focusTeamPoints(game);
+    const score = focusTeamScore(game);
     const opponent = opponentInfo(game);
     totalPoints += points;
 
@@ -373,7 +391,7 @@ function renderRankChart() {
     const titleNode = make("title");
     titleNode.textContent = `Spieltag ${index + 1}, #${game.number}: ${game.rankAfter}. Platz nach ${game.home} ${game.score} ${game.away}`;
     const circle = make("circle", {
-      class: isKoelnWin(game) ? "rank-point rank-point-win" : "rank-point rank-point-loss",
+      class: isFocusTeamWin(game) ? "rank-point rank-point-win" : "rank-point rank-point-loss",
       cx: xFor(index),
       cy: yFor(game.rankAfter),
       r: 5
@@ -452,7 +470,7 @@ function renderFinalStandings() {
       if (row.rank === 2) rowClasses.push("standings-after-promotion-row");
       if (row.rank === 13) rowClasses.push("standings-relegation-row");
       if (row.rank >= 13) rowClasses.push("standings-relegation-zone-row");
-      if (row.team === focusTeam) rowClasses.push("standings-focusTeam-row");
+      if (row.team === focusTeam) rowClasses.push("standings-focus-team-row");
       tr.className = rowClasses.join(" ");
 
       const teamCell = document.createElement("td");
@@ -528,7 +546,7 @@ function renderCrossTable() {
 
   crossTable.teams.forEach((team) => {
     const th = document.createElement("th");
-    th.className = team === focusTeam ? "cross-focusTeam-col" : "";
+    th.className = team === focusTeam ? "cross-focus-team-col" : "";
     th.scope = "col";
     th.title = team;
     const badge = teamBadges[team] || { short: team.slice(0, 3).toUpperCase() };
@@ -540,7 +558,7 @@ function renderCrossTable() {
   const tbody = document.createElement("tbody");
   crossTable.rows.forEach((row) => {
     const tr = document.createElement("tr");
-    if (row.team === focusTeam) tr.classList.add("cross-focusTeam-row");
+    if (row.team === focusTeam) tr.classList.add("cross-focus-team-row");
 
     const teamCell = document.createElement("th");
     teamCell.scope = "row";
@@ -551,7 +569,7 @@ function renderCrossTable() {
     row.cells.forEach((cell) => {
       const td = document.createElement("td");
       td.className = `cross-cell cross-${cell.status}`;
-      if (cell.opponent === focusTeam) td.classList.add("cross-focusTeam-col");
+      if (cell.opponent === focusTeam) td.classList.add("cross-focus-team-col");
       if (cell.title) td.title = `${cell.title}${cell.date ? `, ${cell.date}` : ""}`;
 
       if (cell.status === "self") {
@@ -587,10 +605,10 @@ function seasonStats(filteredGames = games) {
   const scoreCounts = { "3:0": 0, "3:1": 0, "3:2": 0, "2:3": 0, "1:3": 0, "0:3": 0 };
 
   return filteredGames.reduce((stats, game) => {
-    const sets = koelnSets(game);
+    const sets = focusTeamSets(game);
     const score = `${sets.own}:${sets.opponent}`;
-    const ballPoints = koelnBallPoints(game);
-    const points = koelnPoints(game);
+    const ballPoints = focusTeamBallPoints(game);
+    const points = focusTeamPoints(game);
     const isWin = sets.own > sets.opponent;
     const isFiveSet = sets.own + sets.opponent === 5;
 
@@ -694,11 +712,11 @@ function renderSeasonStatsSwitcher() {
   });
 }
 
-function koelnMvpStats() {
+function focusTeamMvpStats() {
   const statsByPlayer = new Map();
 
   games.forEach((game) => {
-    const won = isKoelnWin(game);
+    const won = isFocusTeamWin(game);
     (game.mvps || [])
       .filter((mvp) => mvp.team === focusTeam)
       .forEach((mvp) => {
@@ -717,8 +735,8 @@ function koelnMvpStats() {
   ));
 }
 
-function renderKoelnMvps() {
-  const rows = koelnMvpStats();
+function renderFocusTeamMvps() {
+  const rows = focusTeamMvpStats();
   focusMvpsListEl.innerHTML = "";
 
   rows.forEach((row, index) => {
@@ -731,7 +749,7 @@ function renderKoelnMvps() {
     row.rankNumber = rankNumber;
 
     const item = document.createElement("div");
-    item.className = "focusTeam-mvp";
+    item.className = "focus-team-mvp";
 
     const rank = document.createElement("span");
     rank.className = "mvp-rank";
@@ -856,5 +874,5 @@ renderFinalStandings();
 renderCrossTable();
 renderSeasonStatsSwitcher();
 renderSeasonStats();
-renderKoelnMvps();
+renderFocusTeamMvps();
 renderYoutubeViews();

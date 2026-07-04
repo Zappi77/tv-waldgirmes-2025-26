@@ -271,8 +271,7 @@ h1 {
 .rank-chart-section h3,
 .standings-section h3,
 .cross-table-section h3,
-.straubinger-mvps h3,
-.koeln-mvps h3,
+.focus-team-mvps h3,
 .youtube-stats h3 {
   margin: 0 0 14px;
   font-size: 18px;
@@ -430,12 +429,7 @@ h1 {
   font-weight: 900;
 }
 
-.standings-koeln-row td {
-  background: #eaf4ff;
-  font-weight: 900;
-}
-
-.standings-focusTeam-row td {
+.standings-focus-team-row td {
   background: #eaf4ff;
   font-weight: 900;
 }
@@ -452,13 +446,8 @@ h1 {
   background: #fff7f7;
 }
 
-.standings-koeln-row.standings-relegation-zone-row td,
-.standings-koeln-row td {
-  background: #eaf4ff;
-}
-
-.standings-focusTeam-row.standings-relegation-zone-row td,
-.standings-focusTeam-row td {
+.standings-focus-team-row.standings-relegation-zone-row td,
+.standings-focus-team-row td {
   background: #eaf4ff;
 }
 
@@ -553,23 +542,13 @@ h1 {
   color: var(--muted);
 }
 
-.cross-koeln-row th,
-.cross-koeln-row td,
-.cross-koeln-col {
+.cross-focus-team-row th,
+.cross-focus-team-row td,
+.cross-focus-team-col {
   background: #eaf4ff;
 }
 
-.cross-focusTeam-row th,
-.cross-focusTeam-row td,
-.cross-focusTeam-col {
-  background: #eaf4ff;
-}
-
-.cross-koeln-row .cross-koeln-col {
-  background: #d7ebff;
-}
-
-.cross-focusTeam-row .cross-focusTeam-col {
+.cross-focus-team-row .cross-focus-team-col {
   background: #d7ebff;
 }
 
@@ -674,13 +653,7 @@ h1 {
   white-space: nowrap;
 }
 
-.koeln-mvps {
-  margin-top: 22px;
-  border-top: 1px solid var(--line);
-  padding-top: 18px;
-}
-
-.straubinger-mvps {
+.focus-team-mvps {
   margin-top: 22px;
   border-top: 1px solid var(--line);
   padding-top: 18px;
@@ -699,15 +672,13 @@ h1 {
   font-weight: 800;
 }
 
-.koeln-mvps-list,
-.straubinger-mvps-list,
+.focus-team-mvps-list,
 .youtube-views-list {
   display: grid;
   gap: 10px;
 }
 
-.koeln-mvp,
-.focusTeam-mvp {
+.focus-team-mvp {
   display: grid;
   grid-template-columns: 36px minmax(160px, 1fr) 320px 48px;
   align-items: center;
@@ -1058,9 +1029,62 @@ h1 {
 
 .links-row {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
   margin-top: 0;
+}
+
+.articles-row {
+  display: grid;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+
+.article-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.article-chip {
+  display: flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #bdd3ea;
+  border-radius: 6px;
+  background: #f5f9fd;
+  color: var(--blue-dark);
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.25;
+  padding: 8px 10px;
+  text-decoration: none;
+}
+
+.article-origin {
+  display: inline-flex;
+  width: 36px;
+  min-width: 36px;
+  height: 25px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  background: var(--blue-dark);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.article-title {
+  min-width: 0;
+}
+
+.article-chip:hover {
+  border-color: var(--blue);
+  background: #eaf4ff;
 }
 
 .media-row {
@@ -1097,9 +1121,40 @@ h1 {
   color: #7c8798;
 }
 
+.site-footer {
+  display: flex;
+  width: min(100% - 40px, 1180px);
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  margin: 18px auto 0;
+  padding: 20px 0 28px;
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer nav {
+  display: flex;
+  gap: 18px;
+}
+
+.site-footer a {
+  color: var(--blue-dark);
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
 @media (max-width: 700px) {
-  .koeln-mvp,
-  .focusTeam-mvp {
+  .focus-team-mvp {
     grid-template-columns: 28px minmax(0, 1fr) 40px;
   }
 
@@ -1154,6 +1209,17 @@ h1 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .article-links {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer {
+    width: calc(100% - 20px);
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
   .section-nav {
     display: grid;
     grid-template-columns: 1fr;
@@ -1185,8 +1251,7 @@ h1 {
     text-align: left;
   }
 
-  .koeln-mvp,
-  .focusTeam-mvp {
+  .focus-team-mvp {
     grid-template-columns: 28px minmax(0, 1fr) 40px;
   }
 
